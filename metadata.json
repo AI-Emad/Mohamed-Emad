@@ -1,0 +1,7 @@
+{
+  "name": "Mohamed Emad ",
+  "description": "A comprehensive web application demonstrating a wide range of Gemini API features, including real-time conversation, image generation and editing, video and audio analysis, text-to-speech, and advanced chat functionalities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
